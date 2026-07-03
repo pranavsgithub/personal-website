@@ -1,0 +1,66 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  image: string;
+  href: string;
+}
+
+const { title, description, image, href } = Astro.props;
+---
+
+<a class="card" href={href}>
+    <img src={image} alt={title} />
+
+    <div class="body">
+        <h3>{title}</h3>
+
+        <p>{description}</p>
+
+        <span>View →</span>
+    </div>
+</a>
+
+<style>
+
+.card{
+    display:block;
+    border:1px solid var(--border);
+    border-radius:12px;
+    overflow:hidden;
+    text-decoration:none;
+    color:inherit;
+    transition:.2s;
+    background:white;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 24px rgba(0,0,0,.08);
+}
+
+img{
+    width:100%;
+    aspect-ratio:16/9;
+    object-fit:cover;
+}
+
+.body{
+    padding:1.2rem;
+}
+
+h3{
+    margin:0 0 .8rem;
+}
+
+p{
+    color:var(--text-light);
+    margin-bottom:1rem;
+}
+
+span{
+    color:var(--accent);
+    font-weight:600;
+}
+
+</style>

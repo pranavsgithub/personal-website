@@ -1,0 +1,162 @@
+
+<section class="hero">
+
+    <img src="/profile.jpeg" alt="Pranav Sridhar" class="profile" />
+
+    <div class="content">
+
+        <h2>About Me</h2>
+
+        <p class="about">
+          Hi! I'm Pranav Sridhar, a Second year Undergraduate student at the department of Metallurgical Engineering and Materials Science at IIT Bombay
+        </p>
+        <p> 
+        I enjoy reading and learning about physical phenomena and the physics reasons behind materials' behaviour. Particularly, I'm interested in materials for semiconductors, semiconductor device physics, solid state physics and computational materials science. 
+        </p> 
+
+        <div class="buttons">
+            
+            <a href="https://github.com/pranavsgithub" target="_blank">
+           Github
+                
+            </a>
+
+            <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+                LinkedIn
+            </a>
+
+            <a href="/resume.pdf" target="_blank">
+                Resume
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap:  3rem;
+
+    padding: 0 0;
+}
+
+
+.profile{
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid var(--border);
+}
+
+.content{
+
+    flex:1;
+}
+
+h1{
+
+    font-size:3rem;
+    margin:0;
+}
+
+.subtitle{
+
+    color:var(--text-light);
+
+    font-size:1.15rem;
+
+    margin-top:.6rem;
+}
+
+.about{
+
+    max-width:700px;
+
+    margin-top:0px;
+
+    font-size:1.08rem;
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+    margin-top:2rem;
+
+    flex-wrap:wrap;
+}
+
+.buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 12px;
+
+    background: white;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    color: var(--text);
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.buttons a:hover {
+    background: #000000;
+    color: #ffffff;
+    border-color: #403f3f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.primary{
+
+    background:#111827;
+
+    color:white;
+}
+
+@media(max-width:800px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+min-height:auto;
+}
+
+.about{
+
+margin:auto;
+}
+
+.buttons{
+
+justify-content:center;
+}
+
+}
+
+</style>

@@ -1,0 +1,51 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ProjectRow from "../components/ProjectRow.astro";
+
+---
+
+<Layout>
+
+<h1>Projects</h1>
+
+
+
+<ProjectRow
+title="Interactive Materials Physics Simulator"
+description="Placeholder description."
+image="/projects/project1.png"
+status="In Development"
+href="/projects/project-1"
+/>
+
+<ProjectRow
+title="Computational Materials Project"
+description="Placeholder description."
+image="/projects/project2.png"
+status="Planned"
+href="/projects/project-2"
+/>
+
+<ProjectRow
+title="Research Project"
+description="Placeholder description."
+image="/projects/project3.png"
+status="Planned"
+href="/projects/project-3"
+/>
+
+<style>
+
+.intro{
+
+max-width:700px;
+
+margin-bottom:3rem;
+
+color:var(--text-light);
+
+}
+
+</style>
+
+</Layout>

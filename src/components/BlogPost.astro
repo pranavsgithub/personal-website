@@ -1,0 +1,80 @@
+---
+interface Props {
+    title: string;
+    status: string;
+}
+
+const { title, status } = Astro.props;
+---
+
+<section>
+
+<h1>{title}</h1>
+
+<p class="status">{status}</p>
+
+<h2>Abstract</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>Motivation</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>Content</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>References</h2>
+
+<p>
+Coming soon.
+</p>
+
+<h2>Related</h2>
+
+<p>
+Coming soon.
+</p>
+
+</section>
+
+<style>
+
+.status{
+
+display:inline-block;
+
+margin-bottom:2rem;
+
+padding:.35rem .8rem;
+
+border-radius:999px;
+
+background:#eef2ff;
+
+color:var(--accent);
+
+font-weight:600;
+
+}
+
+section{
+
+max-width:800px;
+
+}
+
+h2{
+
+margin-top:3rem;
+
+}
+
+</style>

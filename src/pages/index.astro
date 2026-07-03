@@ -1,11 +1,108 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
+import Layout from '../layouts/Layout.astro';
+import Hero from "../components/Hero.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import BlogCard from "../components/BlogCard.astro";    
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
-
 <Layout>
-	<Welcome />
+ <Hero />
+ <section>
+
+<h2>Featured Projects</h2>
+
+<p class="section-text">
+Projects I'm currently building and documenting.
+</p>
+
+<div class="grid">
+
+<ProjectCard
+
+title="Interactive Materials Physics Simulator"
+
+description="Coming soon."
+
+href="/projects/project-1"
+
+/>
+
+<ProjectCard
+
+title="Computational Materials Project"
+
+description="Coming soon."
+
+href="/projects/project-2"
+
+/>
+
+<ProjectCard
+
+title="Research Project"
+
+description="Coming soon."
+
+href="/projects/project-3"
+
+/>
+</div>
+<style>
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:2rem;
+
+}
+
+.section-text{
+
+    color:var(--text-light);
+
+    margin-bottom:2rem;
+
+}
+
+</style>
+</section>
+<section class="featured-blog">
+
+<h2>Featured Blog Posts</h2>
+
+<p class="section-text">
+Notes, explanations and things I'm learning.
+</p>
+
+<div class="grid">
+
+<BlogCard
+title="Understanding Effective Mass"
+description="Coming soon."
+image="/blog/post1.png"
+href="/blog/post-1"
+/>
+
+<BlogCard
+title="Building Physics Simulators"
+description="Coming soon."
+image="/blog/post2.png"
+href="/blog/post-2"
+/>
+
+<BlogCard
+title="Reading Research Papers"
+description="Coming soon."
+image="/blog/post3.png"
+href="/blog/post-3"
+/>
+
+</div>
+
+</section>
 </Layout>

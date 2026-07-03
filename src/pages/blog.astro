@@ -1,0 +1,44 @@
+---
+import Layout from "../layouts/Layout.astro";
+import BlogRow from "../components/BlogRow.astro";
+---
+
+<Layout>
+
+<h1>Blog</h1>
+
+<BlogRow
+title="Understanding Effective Mass"
+description="Placeholder description."
+image="/blog/post1.png"
+status="Draft"
+href="/blog/post-1"
+/>
+
+<BlogRow
+title="Building Physics Simulators"
+description="Placeholder description."
+image="/blog/post2.png"
+status="Draft"
+href="/blog/post-2"
+/>
+
+<BlogRow
+title="Reading Research Papers"
+description="Placeholder description."
+image="/blog/post3.png"
+status="Draft"
+href="/blog/post-3"
+/>
+
+<style>
+
+.intro{
+    max-width:700px;
+    margin-bottom:3rem;
+    color:var(--text-light);
+}
+
+</style>
+
+</Layout>

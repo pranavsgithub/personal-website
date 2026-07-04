@@ -1,0 +1,21 @@
+---
+import katex from "katex";
+
+interface Props {
+  latex: string;
+  inline?: boolean;
+}
+
+const { latex, inline = false } = Astro.props;
+
+const html = katex.renderToString(latex, {
+  displayMode: !inline,
+  throwOnError: false,
+});
+---
+
+{inline ? (
+  <span set:html={html} />
+) : (
+  <div set:html={html} />
+)}

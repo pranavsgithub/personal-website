@@ -1,17 +1,86 @@
 
 ---
 import Layout from "../../layouts/Layout.astro";
-import BlogPost from "../../components/BlogPost.astro";
+
 ---
 
 <Layout>
 
-<BlogPost
+<section>
 
-title="Blog 1"
+<h1>Analyzing my first scientific paper</h1>
 
-status="In Development"
+<p class="status">In Development</p>
 
-/>
+<h2>Background</h2>
+<p> Through this blog post, I am to analyse a well-known scientific paper by Prof. Martin A Green, Titled Intrinsic concentration, effective densities of states, and
+effective mass in silicon. Through this exercise, I aim to familiarize myself with the art of reading and analyzing scientific papers and applying 
+theoretical knowledge gained by studying related textbooks & courses to real life applications. Throughout this blog post, I shall analyze the paper through the 3 pass approach stated in 'How to Read a Paper' by Dr. S. Keshav</p>
+<h2>Abstract</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>Motivation</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>Content</h2>
+
+<p>
+Lorem ipsum...
+</p>
+
+<h2>References</h2>
+
+<p>
+Coming soon.
+</p>
+
+<h2>Related</h2>
+
+<p>
+Coming soon.
+</p>
+
+</section>
+
+<style>
+
+.status{
+
+display:inline-block;
+
+margin-bottom:2rem;
+
+padding:.35rem .8rem;
+
+border-radius:999px;
+
+background:#eef2ff;
+
+color:var(--accent);
+
+font-weight:600;
+
+}
+
+section{
+
+max-width:800px;
+
+}
+
+h2{
+
+margin-top:3rem;
+
+}
+
+</style>
 
 </Layout>
+

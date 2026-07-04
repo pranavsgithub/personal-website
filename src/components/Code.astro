@@ -1,0 +1,17 @@
+---
+import { codeToHtml } from "shiki";
+
+interface Props {
+  code: string;
+  lang?: string;
+}
+
+const { code, lang = "python" } = Astro.props;
+
+const html = await codeToHtml(code, {
+  lang,
+  theme: "github-light",
+});
+---
+
+<div set:html={html} />

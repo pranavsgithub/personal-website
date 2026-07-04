@@ -1,0 +1,16 @@
+DO NOT FORGET TO IMPORT COMPONENTS 
+
+<Code lang="bash" code = {'streamlit run app.py'}/> 
+
+for inserting code block 
+
+ <Equation
+  latex={"E(k)=\\frac{\\hbar^2 k^2}{2m}"}
+/> 
+
+for inserting block equation 
+
+ <Equation inline
+  latex={"E(k)=\\frac{\\hbar^2 k^2}{2m}"}
+/> 
+
